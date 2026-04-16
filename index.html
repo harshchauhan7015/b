@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <meta name="description" content="A special birthday surprise just for you">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="floating-hearts-bg"></div>
+
+    <div id="balloons-container"></div>
+
+    <div id="screen-surprise" class="screen active">
+        <div class="heart-container">
+            <h2 class="screen-title">READY FOR A SMALL SURPRISE?</h2>
+            <div class="image-frame">
+                <img src="images/gift.png" alt="Gift box" class="screen-image gift-bounce" id="gift-img">
+            </div>
+            <div class="btn-row">
+                <button class="pill-btn pink-btn" id="btn-surprise-yes">YES</button>
+                <button class="pill-btn pink-btn" id="btn-surprise-no">NO!</button>
+            </div>
+            <p class="hint-text">(Tap anywhere to start the magic ✨)</p>
+        </div>
+    </div>
+
+    <div id="screen-dare" class="screen">
+        <div class="heart-container">
+            <h2 class="screen-title">HOW DARE YOU, CLICK YES!</h2>
+            <div class="image-frame">
+                <img src="images/dramatic-cat.png" alt="Dramatic cat" class="screen-image img-shake">
+            </div>
+            <div class="btn-row">
+                <button class="pill-btn pink-btn" id="btn-fine">Fine</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-love" class="screen">
+        <div class="heart-container">
+            <h2 class="screen-title">DO YOU LOVE ME?</h2>
+            <div class="image-frame">
+                <img src="images/love-cat.png" alt="Cute cat" class="screen-image cat-wiggle">
+            </div>
+            <div class="btn-row">
+                <button class="pill-btn pink-btn" id="btn-love-yes">YES</button>
+                <button class="pill-btn pink-btn" id="btn-love-no">NO</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-thanks" class="screen">
+        <div class="heart-container">
+            <h2 class="screen-title">THANKS!! 🥰</h2>
+            <div class="image-frame">
+                <img src="images/happy-cat.png" alt="Happy white cat" class="screen-image img-pulse">
+            </div>
+            <div class="btn-row">
+                <button class="pill-btn action-btn" id="btn-click-here">CLICK HERE</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-smile" class="screen">
+        <div class="heart-container">
+            <h2 class="screen-title">DO YOU KNOW, I LOVE YOUR SMILE?</h2>
+            <div class="image-frame">
+                <img src="images/smile-cat.png" alt="Smiling cute cat" class="screen-image img-glow">
+            </div>
+            <div class="btn-row">
+                <button class="pill-btn pink-btn" id="btn-smile-yes">YES</button>
+                <button class="pill-btn pink-btn" id="btn-smile-ohyes">OH YES</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-birthday" class="screen">
+        <div class="birthday-card-wrapper">
+            <div class="birthday-card glass-panel">
+                <div class="love-note">
+                    <p class="note-text">With all my love,</p>
+                    <p class="note-text">Always yours ❤️</p>
+                </div>
+
+                <h1 class="birthday-title shimmer-text" id="typewriter-text"></h1>
+
+                <div class="photo-gallery">
+                    <div class="photo-item photo-1 tilt-card" id="photo1">
+                        <img src="images/photo1.jpg" alt="Our memory together" class="gallery-photo">
+                    </div>
+                    <div class="photo-item photo-2 tilt-card" id="photo2">
+                        <div class="vinyl-record">
+                            <div class="vinyl-outer">
+                                <div class="vinyl-groove groove-1"></div>
+                                <div class="vinyl-groove groove-2"></div>
+                                <div class="vinyl-groove groove-3"></div>
+                                <div class="vinyl-inner">
+                                    <div class="vinyl-label">
+                                        <span class="vinyl-heart">💛</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-item photo-3 tilt-card" id="photo3">
+                        <img src="images/photo2.jpg" alt="Our special moment" class="gallery-photo">
+                    </div>
+                </div>
+
+                <div class="music-player" id="music-player">
+                    <div class="player-bar">
+                        <button class="play-btn" id="play-btn">⏸</button>
+                        <div class="player-info">
+                            <span class="song-name">Yellow - Coldplay 💛</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="../wish/yellow.mp3.mpeg" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
